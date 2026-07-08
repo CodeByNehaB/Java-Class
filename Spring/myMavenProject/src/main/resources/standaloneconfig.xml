@@ -1,0 +1,51 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xmlns:util="http://www.springframework.org/schema/util"
+       xmlns:c="http://www.springframework.org/schema/c"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util.xsd
+           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Standalone List -->
+    <util:list id="bestFriend" list-class="java.util.LinkedList">
+        <value>Rohan</value>
+        <value>Monika</value>
+        <value>Vipul</value>
+        <value>Meeta</value>
+    </util:list>
+
+    <!-- Standalone Map -->
+    <util:map id="fees" map-class="java.util.HashMap">
+        <entry key="Spring Framework" value="8000"/>
+        <entry key="Java" value="32000"/>
+        <entry key="Python" value="28000"/>
+        <entry key="Django" value="10000"/>
+    </util:map>
+
+    <!-- Standalone Properties -->
+    <util:properties id="dbProps">
+        <prop key="driver">com.connection.mysql</prop>
+        <prop key="User">Root</prop>
+        <prop key="password">154862</prop>
+    </util:properties>
+
+    <!-- Beans -->
+    <bean id="Person1" class="com.springcore.standalone.Person">
+        <property name="friends" ref="bestFriend"/>
+        <property name="feeStr" ref="fees"/>
+        <property name="properties" ref="dbProps"/>
+    </bean>
+
+   <bean id="Person2" class="com.springcore.standalone.Person">
+        <property name="friends" ref="bestFriend"/>
+    </bean>
+    <!---
+       <bean id="Person3" class="com.springcore.standalone.Person">
+           <property name="friends" ref="bestFriend"/>
+       </bean>
+   -->
+</beans>
+

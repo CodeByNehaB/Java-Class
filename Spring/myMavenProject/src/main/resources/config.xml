@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+  https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+ <bean id="student" class="com.example.Student">
+     <property name="id" value="01" />
+     <property name="name" value="Ram"/>
+     <property name="location" value="Nagpur"/>
+     <property name="age" value="45"/>
+
+
+
+ </bean>
+    <bean id="student2" class="com.example.Student">
+        <property name="id" value="02" />
+        <property name="name" value="Mohan"/>
+        <property name="location" value="Delhi"/>
+        <property name="age" value="50"/>
+
+
+
+    </bean>
+
+
+
+
+</beans>

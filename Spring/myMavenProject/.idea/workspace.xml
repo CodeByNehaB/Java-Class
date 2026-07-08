@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c80cb6f8-3078-4cb6-af38-02a599859534" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../Educadd/src/Applet/.idea/Applet.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringJDBCProject/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringJDBCProject/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringJDBCProject/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringJDBCProject/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringJDBCProject/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringJDBCProject/src/main/java/com/Spring/jdbc/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringJDBCProject/src/test/java/com/Spring/jdbc/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Educadd/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Educadd/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Educadd/src/OOPS/varargs.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Educadd/src/OOPS/varargs.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/src/main/java/com/example/learningSpringBootApp/LearningSpringBootAppApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/src/main/java/com/example/learningSpringBootApp/PaymentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/src/main/java/com/example/learningSpringBootApp/RazorpayPaymentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/src/main/java/com/example/learningSpringBootApp/StripePaymentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lectures/learningSpringBootApp/src/test/java/com/example/learningSpringBootApp/LearningSpringBootAppApplicationTests.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/main/java/com/springcore/ref/Test.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3BQlEZgUO6fgZvurIoEv4cyqDxw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Application.DemoMain.executor": "Run",
+    "Application.Test.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/neha work/java class/Spring/myMavenProject",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.springcore.auto.wire" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\neha work\java class\Spring\myMavenProject\src\main\java\com\springcore\collections" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\neha work\java class\Spring\myMavenProject\src\main\resources" />
+      <recent name="E:\neha work\java class\Spring\myMavenProject\src\main\java\com\springcore\ref" />
+      <recent name="E:\neha work\java class\Spring\myMavenProject\src\main\java\com\springcore\collection" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c80cb6f8-3078-4cb6-af38-02a599859534" name="Changes" comment="" />
+      <created>1774429064846</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774429064846</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/springcore/auto/wire/annotation/Car.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/springcore/sterotype/Student.java</url>
+          <line>14</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-field">
+          <url>file://$PROJECT_DIR$/src/main/java/com/springcore/javaConfig/Student.java</url>
+          <line>17</line>
+          <properties field="ar" />
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

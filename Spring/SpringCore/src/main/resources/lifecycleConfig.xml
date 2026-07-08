@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+  https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--bean definition with custom init and destroy method-->
+    <bean id="hello" class="com.Spring.Core.lifecycle.HelloWorld" init-method="init" destroy-method="destroy" >
+
+    </bean>
+
+    <bean id="hello2" class="com.Spring.Core.lifecycle.FirstProgram">
+
+    </bean>
+
+
+    </beans>
